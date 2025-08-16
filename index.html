@@ -1,0 +1,775 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="font/font.css">
+    <link rel="stylesheet" href="icon/fontawesome-free-6.5.1-web/css/all.min.css">
+    <link rel="stylesheet" href="OwlCarousel/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/phone.css">
+    <link rel="stylesheet" href="OwlCarousel/css/owl.theme.default.min.css">
+    <title>atr-sina</title>
+</head>
+
+<body>
+    <!-- header -->
+    <div class="header-wrapper">
+        <div class="logo-box">
+            <img src="img/logo.png" alt="لوگو">
+        </div>
+        <div class="container">
+            <div class="row header-top">
+                <div class="d-flex d-md-none justify-content-between  w-100 px-3">
+                    <div class="d-flex align-items-center gap-2">
+                        <div id="menuToggle" class="icon-circle bg-light">
+                            <i class="fa-solid fa-ellipsis-vertical"></i>
+                        </div>
+                        <div class="icon-circle bg-light position-relative">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-success">0</span>
+                        </div>
+                        <div id="mobileUserIcon" class="icon-circle bg-light" style="cursor: pointer;">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+
+                    </div>
+                    <div class="fw-bold fs-5">عطر سینا</div>
+                </div>
+                <div class="col-auto  phone-non position-relative">
+                    <div class="bg-primary icon-circle text-white  phone-icon-wrapper">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div class="phone-number-box">09918529223</div>
+                </div>
+                <div class="col-12 col-md-5 me-md-3 px-0">
+                    <div class="search-box">
+                        <input type="text" placeholder="کلید واژه مورد نظر" class="form-control text-end" dir="rtl">
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    </div>
+                </div>
+                <div class="col-md-2 justify-content-end d-flex shop-icon">
+                    <div id="userIcon" class="bg-primary icon-circle text-white mx-2" style="cursor: pointer;">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <div id="authModal" class="modal-container d-none text-end" dir="rtl">
+                        <div id="loginPage" class="auth-box">
+                            <h5 class="mb-3">حساب کاربری</h5>
+                            <input type="email" class="form-control mb-2 input-form" placeholder="ایمیل">
+                            <input type="password" class="form-control mb-2 input-form" placeholder="رمز عبور">
+                            <div class="form-check mb-2 mt-2">
+                                <input class="form-check-input" type="checkbox" id="rememberMe">
+                                <label class="form-check-label" for="rememberMe">مرا به خاطر بسپار</label>
+                            </div>
+                            <div class="d-flex justify-content-between mb-2 mt-3">
+                                <button class="btn btn-link p-0 text-decoration-none w-50 vorod-btn-1 mx-1 py-2"
+                                    id="forgotPasswordBtn">فراموشی رمز</button>
+                                <button class="btn btn-link p-0 text-decoration-none w-50  vorod-btn-2"
+                                    id="openSignupBtn">باز کردن
+                                    حساب</button>
+                            </div>
+                            <div class="divider"><span>یا</span></div>
+                            <button class="btn btn-primary w-100 mt-3">ورود به حساب</button>
+                        </div>
+
+                        <div id="signupPage" class="auth-box d-none">
+                            <h5 class="mb-3">ثبت‌نام</h5>
+                            <input type="text" class="form-control mb-2 input-form" placeholder="شماره تماس">
+                            <input type="email" class="form-control mb-2 input-form" placeholder="ایمیل">
+                            <input type="password" class="form-control mb-3 input-form" placeholder="رمز عبور">
+                            <button class="btn btn-primary w-100 mb-2">تأیید</button>
+                            <button class="btn btn-link w-100 text-decoration-none" id="backToLogin1">بازگشت به
+                                ورود</button>
+                        </div>
+
+                        <div id="forgotPasswordPage" class="auth-box d-none">
+                            <h5 class="mb-3">فراموشی رمز</h5>
+                            <input type="text" class="form-control mb-3 input-form" placeholder="شماره یا ایمیل">
+                            <button class="btn btn-primary w-100 mb-2">تأیید</button>
+                            <button class="btn btn-link w-100 text-decoration-none" id="backToLogin2">بازگشت به
+                                ورود</button>
+                        </div>
+                    </div>
+                    <div class="bg-success icon-circle text-white ii phone-non">
+                        <i class="fa-solid fa-bag-shopping "></i>
+                    </div>
+                </div>
+            </div>
+            <div id="customCartSidebar" class="custom-cart-sidebar">
+                <div class="custom-cart-header">
+                    <span>سبد خرید</span>
+                    <button id="closeCustomCartSidebar" class="custom-cart-close">&times;</button>
+                </div>
+                <div class="custom-cart-body">
+                    <p class="m-0">محصولی در سبد خرید ندارید</p>
+                </div>
+            </div>
+            <div id="customCartOverlay" class="custom-cart-overlay"></div>
+            <div id="sidebarMenu" class="sidebar">
+                <div class="sidebar-header">
+                    <span class="fw-bold">منو</span>
+                    <button id="closeSidebar" class="btn-close btn-close-white"></button>
+                </div>
+                <div class="sidebar-links d-flex flex-column text-end">
+                    <a href="#">خانه</a>
+                    <a href="#">برندها</a>
+                    <a href="#">همه محصولات</a>
+                    <a href="#">اسانس مردانه</a>
+                    <a href="#">اسانس زنانه</a>
+                    <a href="#">دانستنی‌های عطر و ادکلن</a>
+                    <a href="#">پیگیری سفارش</a>
+                    <a href="#">درباره ما</a>
+                    <a href="#">تماس با ما</a>
+                </div>
+            </div>
+            <div id="sidebarOverlay" class="sidebar-overlay"></div>
+            <div class="row header-menu">
+                <div class="col-12 d-flex justify-content-end flex-wrap menu-links">
+                    <a href="#">تماس با ما</a>
+                    <a href="#">درباره ما</a>
+                    <a href="#">پیگیری سفارش</a>
+                    <a href="#">دانستنی‌های عطر و ادکلن</a>
+                    <a href="#">اسانس زنانه</a>
+                    <a href="#">اسانس مردانه</a>
+                    <a href="#">همه محصولات</a>
+                    <a href="#">برندها</a>
+                    <a href="#">خانه</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- end header -->
+    <!-- slider -->
+    <div id="mainSlider" class="carousel slide carousel-fade " data-bs-ride="carousel" data-bs-interval="4000">
+        <div class="carousel-inner">
+
+            <div class="carousel-item active position-relative">
+                <img src="img/slider-1.jpg" class="d-block w-100" alt="slide1">
+                <div class="slider-caption">
+                    <p class="line line-1 text-start">اسانس ادکلنی زنانه</p>
+                    <h2 class="line line-2 text-end mx-5">بهترین عطر و اسانس ادکلنی زنانه</h2>
+                    <p class="line line-3 text-center">
+                        تخفیف‌های رویایی <span class="text-warning fw-bold">۲۰٪</span>
+                    </p>
+                    <div class="line line-4 text-start mx-5 baner-btn">
+                        <a href="#" class="btn btn-dark px-4 py-2 mt-2 baner-btn2">مشاهده محصولات</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item position-relative">
+                <img src="img/slider-2.jpg" class="d-block w-100" alt="slide2">
+                <div class="slider-caption">
+                    <p class="line line-1 line-1-2 text-start">اسانس ادکلنی مردانه</p>
+                    <h2 class="line line-2 text-end mx-5">جدیدترین رایحه‌های مردانه</h2>
+                    <p class="line line-3 text-center">
+                        تخفیف ویژه <span class="text-warning fw-bold">۱۵٪</span>
+                    </p>
+                    <div class="line line-4 text-end baner-btn3  baner-btn">
+                        <a href="#" class="btn btn-dark px-4 py-2 mt-2 baner-btn2">مشاهده محصولات</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#mainSlider" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#mainSlider" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+    <!-- end slider -->
+    <!-- por frosh tarin ha -->
+    <section class="py-4 por-frosh p-r">
+        <div class="bg-image"></div>
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-12">
+                    <div class="d-flex align-items-center margin-porfrosh">
+                        <div class="border-dotted flex-grow-1 me-3"></div>
+                        <div class="d-flex align-items-center phone-css-m">
+                            <span class="ms-2 fw-bold mx-2 phone-css-s">پرفروش‌ترین‌ها</span>
+                            <i class="fa-solid fa-table-columns por-frosh-icon phone-css-s"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row ">
+                <div class="col-12">
+                    <div class="owl-carousel owl-porfrosh owl-theme">
+                        <div class="item">
+                            <div class="card text-center p-2">
+                                <img src="img/card-img-2.jpg" class="card-img-top mx-auto" alt="عطر">
+                                <div class="card-body">
+                                    <h6 class="fw-bold h6-size">اسانس عطر کرید اونتوس</h6>
+                                    <p class="fw-bold h6-size"> Creed aventus_</p>
+                                    <div class="d-flex justify-content-between align-items-center mt-3">
+                                        <div>
+                                            <i class="fa-solid fa-cart-shopping porfrosh-icon "></i>
+                                            <i class="fa-regular fa-heart like-icon porfrosh-icon"></i>
+                                        </div>
+                                        <p class="text-primary fw-bold mb-0 porfrosh-toman">۲۵,۰۰۰ <span
+                                                class="h6-size">
+                                                تومان</span></p>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="item  position-relative">
+                            <div class="badge vije-box text-white position-absolute top-0 start-0 m-2 mt-5 px-2 py-1 ">
+                                ویژه
+                            </div>
+                            <div class="card text-center p-2">
+                                <img src="img/card-img-1.jpg" class="card-img-top mx-auto" alt="عطر">
+                                <div class="card-body">
+                                    <h6 class="fw-bold h6-size">اسانس عطر تام فورد فاکینگ </h6>
+                                    <p class="fw-bold h6-size"> فابولوس ...om ford fucink </p>
+                                    <div class="d-flex justify-content-between align-items-center mt-3">
+                                        <div>
+                                            <i class="fa-solid fa-cart-shopping  porfrosh-icon "></i>
+                                            <i class="fa-regular fa-heart like-icon porfrosh-icon"></i>
+                                        </div>
+                                        <p class="text-primary fw-bold mb-0  porfrosh-toman">۲۵,۰۰۰ <span
+                                                class="h6-size">
+                                                تومان</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item ">
+                            <div class="card text-center p-2">
+                                <img src="img/card-img-3.jpg" class="card-img-top mx-auto" alt="عطر">
+                                <div class="card-body">
+                                    <h6 class="fw-bold h6-size">اسانس عطر دیور ساواج مردانه </h6>
+                                    <p class="fw-bold h6-size">dior savage</p>
+                                    <div class="d-flex justify-content-between align-items-center mt-3">
+                                        <div>
+                                            <i class="fa-solid fa-cart-shopping  porfrosh-icon"></i>
+                                            <i class="fa-regular fa-heart like-icon porfrosh-icon"></i>
+                                        </div>
+                                        <p class="text-primary fw-bold mb-0  porfrosh-toman">۲۵,۰۰۰ <span
+                                                class="h6-size">
+                                                تومان</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="card text-center p-2">
+                                <img src="img/card-img-4.jpg" class="card-img-top mx-auto" alt="عطر">
+                                <div class="card-body">
+                                    <h6 class="fw-bold h6-size">اسانس عطر اورتو پاریسی </h6>
+                                    <p class="fw-bold h6-size">مگاماره orto paris megamare</p>
+                                    <div class="d-flex justify-content-between align-items-center mt-3">
+                                        <div>
+                                            <i class="fa-solid fa-cart-shopping  porfrosh-icon"></i>
+                                            <i class="fa-regular fa-heart like-icon porfrosh-icon"></i>
+                                        </div>
+                                        <p class="text-primary fw-bold mb-0  porfrosh-toman">۲۵,۰۰۰ <span
+                                                class="h6-size">
+                                                تومان</span></p>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="item position-relative">
+                            <div class="badge vije-box text-white position-absolute top-0 start-0 m-2 mt-5 px-2 py-1 ">
+                                ویژه
+                            </div>
+                            <div class="card text-center p-2">
+                                <img src="img/card-img-5.jpg" class="card-img-top mx-auto" alt="عطر">
+                                <div class="card-body">
+                                    <h6 class="fw-bold h6-size">اسانس عطر بلو دشنل مردانه</h6>
+                                    <p class="fw-bold h6-size">Chanel Bleu</p>
+                                    <div class="d-flex justify-content-between align-items-center mt-3">
+                                        <div>
+                                            <i class="fa-solid fa-cart-shopping porfrosh-icon"></i>
+                                            <i class="fa-regular fa-heart like-icon porfrosh-icon"></i>
+                                        </div>
+
+                                        <p class="text-primary fw-bold mb-0 porfrosh-toman">۲۵,۰۰۰ <span
+                                                class="h6-size">تومان</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end por frosh tarin ha -->
+    <!-- esans mardane -->
+    <section class="py-4 mardane-bg">
+        <div class="container position-relative">
+            <div class="line-blue"></div>
+            <div class="row align-items-center justify-content-between position-relative row-esans">
+                <div class="col-auto">
+                    <div class="observe-btn-wrapper view-all-css">
+                        <button class="btn btn-light btn-view-all d-flex align-items-center rounded-pill ">
+                            <span class="ms-2 mx-2 txt-view-all fw-bold">مشاهده همه</span>
+                            <span class="badge bg-info text-white rounded-circle p-2 icon-view-all">
+                                <i class="fa-solid fa-angle-left"></i>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+                <div class="col-auto d-flex align-items-center gap-3">
+                    <div class="text-end">
+                        <div class="fw-bold text-dark mb-3">اسانس مردانه</div>
+                        <small class="text-muted">تا 20 درصد تخفیف</small>
+                    </div>
+                    <div class="position-relative">
+                        <div
+                            class="bg-info text-white rounded-3 d-flex justify-content-center align-items-center icon-box">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+                        <div class="triangle-box "></div>
+                    </div>
+                </div>
+            </div>
+            <div class="owl-carousel owl-men-carousel owl-theme mt-2">
+                <div class="item">
+                    <div class="card product-card">
+                        <img src="img/esans-mardane-1.jpg" class="card-img-top product-image" alt="محصول">
+                        <div class="card-body text-center product-info">
+                            <p class="text-muted product-price gimat-box">25,000 تومان</p>
+                            <h6 class="card-title product-title h6-size-1-1"> اسانس عطر ورساچه دیلان بلو Versace Dylan
+                                Blue</h6>
+                        </div>
+                        <div class="product-footer">
+                            <button class="icon-btn" title="افزودن به سبد"><i
+                                    class="fa-solid fa-cart-shopping"></i></button>
+                            <button class="icon-btn" title="پسندیدن"><i class="fa-regular fa-heart"></i></button>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card product-card">
+                        <img src="img/esans-mardane-2.jpg" class="card-img-top product-image mt-2" alt="محصول">
+                        <div class="card-body text-center product-info">
+                            <p class="text-muted product-price gimat-box">25,000 تومان</p>
+                            <h6 class="card-title product-title h6-size-1"> عطر اسانس مالیزیا یومو وتیور سبز (مالزیا)
+                                Malizia Uomo Vetyver</h6>
+                        </div>
+                        <div class="product-footer">
+                            <button class="icon-btn" title="افزودن به سبد"><i
+                                    class="fa-solid fa-cart-shopping"></i></button>
+                            <button class="icon-btn" title="پسندیدن"><i class="fa-regular fa-heart"></i></button>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card product-card">
+                        <img src="img/esans-mardane-3.jpg" class="card-img-top product-image mt-2" alt="محصول">
+                        <div class="card-body text-center product-info">
+                            <p class="text-muted product-price gimat-box">25,000 تومان</p>
+                            <h6 class="card-title product-title h6-size-1"> عطر اسانس جیوانچی جنتلمن اونلی ابسولوت
+                                Givenchy Gentlemen </h6>
+                        </div>
+                        <div class="product-footer">
+                            <button class="icon-btn" title="افزودن به سبد"><i
+                                    class="fa-solid fa-cart-shopping"></i></button>
+                            <button class="icon-btn" title="پسندیدن"><i class="fa-regular fa-heart"></i></button>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card product-card">
+                        <img src="img/esans-mardane-4.jpg" class="card-img-top product-image mt-2" alt="محصول">
+                        <div class="card-body text-center product-info">
+                            <p class="text-muted product-price gimat-box">25,000 تومان</p>
+                            <h6 class="card-title product-title h6-size-1"> عطر 212 وی آی پی بلک Carolina Herrera 212
+                                VIP Black</h6>
+                        </div>
+                        <div class="product-footer">
+                            <button class="icon-btn" title="افزودن به سبد"><i
+                                    class="fa-solid fa-cart-shopping"></i></button>
+                            <button class="icon-btn" title="پسندیدن"><i class="fa-regular fa-heart"></i></button>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- end esans mardane -->
+        <!-- esans zanane -->
+
+        <div class="container position-relative mt-3">
+            <div class=" line-purple"></div>
+            <div class="row align-items-center justify-content-between position-relative row-esans">
+                <div class="col-auto">
+                    <div class="observe-btn-wrapper view-all-css">
+                        <button class="btn btn-light btn-view-all d-flex align-items-center rounded-pill ">
+                            <span class="ms-2 mx-2 txt-view-all fw-bold">مشاهده همه</span>
+                            <span class="badge bg-info text-white rounded-circle p-2 icon-view-all icon-view-all-1">
+                                <i class="fa-solid fa-angle-left"></i>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+                <div class="col-auto d-flex align-items-center gap-3">
+                    <div class="text-end">
+                        <div class="fw-bold text-dark mb-3">اسانس زنانه</div>
+                        <small class="text-muted">تا 20 درصد تخفیف</small>
+                    </div>
+                    <div class="position-relative">
+                        <div
+                            class="bg-info text-white rounded-3 d-flex justify-content-center align-items-center icon-box  icon-box-1">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+                        <div class="triangle-box triangle-box-1"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="owl-carousel owl-men-carousel owl-theme mt-2">
+                <div class="item">
+                    <div class="card product-card">
+                        <img src="img/esans-zanane-1.jpg" class="card-img-top product-image" alt="محصول">
+                        <div class="card-body text-center product-info">
+                            <p class="text-muted product-price gimat-box">25,000 تومان</p>
+                            <h6 class="card-title product-title h6-size-1-1"> اسانس عطر ورساچه دیلان بلو Versace Dylan
+                                Blue</h6>
+                        </div>
+                        <div class="product-footer">
+                            <button class="icon-btn" title="افزودن به سبد"><i
+                                    class="fa-solid fa-cart-shopping"></i></button>
+                            <button class="icon-btn" title="پسندیدن"><i class="fa-regular fa-heart"></i></button>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card product-card">
+                        <img src="img/esans-zanane-2.jpg" class="card-img-top product-image mt-2" alt="محصول">
+                        <div class="card-body text-center product-info">
+                            <p class="text-muted product-price gimat-box">25,000 تومان</p>
+                            <h6 class="card-title product-title h6-size-1"> عطر اسانس مالیزیا یومو وتیور سبز (مالزیا)
+                                Malizia Uomo Vetyver</h6>
+                        </div>
+                        <div class="product-footer">
+                            <button class="icon-btn" title="افزودن به سبد"><i
+                                    class="fa-solid fa-cart-shopping"></i></button>
+                            <button class="icon-btn" title="پسندیدن"><i class="fa-regular fa-heart"></i></button>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card product-card">
+                        <img src="img/esans-zanane-3.jpg" class="card-img-top product-image mt-2" alt="محصول">
+                        <div class="card-body text-center product-info">
+                            <p class="text-muted product-price gimat-box">25,000 تومان</p>
+                            <h6 class="card-title product-title h6-size-1"> عطر اسانس جیوانچی جنتلمن اونلی ابسولوت
+                                Givenchy Gentlemen </h6>
+                        </div>
+                        <div class="product-footer">
+                            <button class="icon-btn" title="افزودن به سبد"><i
+                                    class="fa-solid fa-cart-shopping"></i></button>
+                            <button class="icon-btn" title="پسندیدن"><i class="fa-regular fa-heart"></i></button>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card product-card">
+                        <img src="img/esans-zanane-4.jpg" class="card-img-top product-image mt-2" alt="محصول">
+                        <div class="card-body text-center product-info">
+                            <p class="text-muted product-price gimat-box">25,000 تومان</p>
+                            <h6 class="card-title product-title h6-size-1"> عطر 212 وی آی پی بلک Carolina Herrera 212
+                                VIP Black</h6>
+                        </div>
+                        <div class="product-footer">
+                            <button class="icon-btn" title="افزودن به سبد"><i
+                                    class="fa-solid fa-cart-shopping"></i></button>
+                            <button class="icon-btn" title="پسندیدن"><i class="fa-regular fa-heart"></i></button>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--  brand ha -->
+            <div class="row mb-4 mt-4">
+                <div class="col-12">
+                    <div class="d-flex align-items-center">
+                        <div class="border-dotted flex-grow-1 me-3"></div>
+                        <div class="d-flex align-items-center phone-css-m">
+                            <span class="ms-2 fw-bold mx-2 phone-css-s"> برند ها</span>
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="brand-slider owl-carousel owl-theme">
+                <div class="item"><img src="img/brand-1.jpg" alt="brand1"></div>
+                <div class="item"><img src="img/brand-2.jpg" alt="brand2"></div>
+                <div class="item"><img src="img/brand-3.jpg" alt="brand3"></div>
+                <div class="item"><img src="img/brand-4.jpg" alt="brand4"></div>
+                <div class="item"><img src="img/brand-5.jpg" alt="brand5"></div>
+                <div class="item"><img src="img/brand-6.jpg" alt="brand6"></div>
+                <div class="item"><img src="img/brand-7.jpg" alt="brand7"></div>
+            </div>
+        </div>
+    </section>
+    <!-- end esans zanane -->
+    <div>
+        <div class="bg-image-buton"></div>
+    </div>
+    <!-- mahsole pishnahadi -->
+    <section class="py-4 por-frosh p-r mt-4">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-12">
+                    <div class="d-flex align-items-center ">
+                        <div class="border-dotted flex-grow-1 me-3"></div>
+                        <div class="d-flex align-items-center phone-css-m">
+                            <span class="ms-2 fw-bold mx-2 phone-css-s"> محصولات پیشنهادی</span>
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="owl-carousel pishnahadi">
+                    <div class="item">
+                        <img src="img/pishnahadi-1.jpg" alt="Dior Homme" class="mx-auto">
+                        <div class="card-body ">
+                            <p class="text-primary fw-bold mb-0 porfrosh-toman mb-2 d-flex justify-content-start">۲۵,۰۰۰
+                                <span class="h6-size mx-1">
+                                    تومان</span>
+                            </p>
+                            <h6 class="fw-bold h6-size h6-size-2 line-height-normal"> عطر اورتو پاریسی مگاماره ORTO
+                                PARISI Megamare</h6>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <div>
+                                    <i class="fa-solid fa-cart-shopping porfrosh-icon "></i>
+                                    <i class="fa-regular fa-heart like-icon porfrosh-icon"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item">
+                        <img src="img/pishnahadi-2.jpg" alt="Dior Homme" class="mx-auto">
+                        <div class="card-body ">
+                            <p class="text-primary fw-bold mb-0 porfrosh-toman mb-2 d-flex justify-content-start">۲۵,۰۰۰
+                                <span class="h6-size mx-1">
+                                    تومان</span>
+                            </p>
+                            <h6 class="fw-bold h6-size h6-size-2 line-height-normal"> عطر اورتو پاریسی مگاماره ORTO
+                                PARISI Megamare</h6>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <div>
+                                    <i class="fa-solid fa-cart-shopping porfrosh-icon "></i>
+                                    <i class="fa-regular fa-heart like-icon porfrosh-icon"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="img/pishnahadi-3.jpg" alt="Dior Homme" class="mx-auto">
+                        <div class="card-body ">
+                            <p class="text-primary fw-bold mb-0 porfrosh-toman mb-2 d-flex justify-content-start">۲۵,۰۰۰
+                                <span class="h6-size mx-1">
+                                    تومان</span>
+                            </p>
+                            <h6 class="fw-bold h6-size h6-size-2 line-height-normal"> عطر اورتو پاریسی مگاماره ORTO
+                                PARISI Megamare</h6>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <div>
+                                    <i class="fa-solid fa-cart-shopping porfrosh-icon "></i>
+                                    <i class="fa-regular fa-heart like-icon porfrosh-icon"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item">
+                        <img src="img/pishnahadi-4.jpg" alt="Dior Homme" class="mx-auto">
+                        <div class="card-body ">
+                            <p class="text-primary fw-bold mb-0 porfrosh-toman mb-2 d-flex justify-content-start">۲۵,۰۰۰
+                                <span class="h6-size mx-1">
+                                    تومان</span>
+                            </p>
+                            <h6 class="fw-bold h6-size h6-size-2 line-height-normal"> عطر اورتو پاریسی مگاماره ORTO
+                                PARISI Megamare</h6>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <div>
+                                    <i class="fa-solid fa-cart-shopping porfrosh-icon "></i>
+                                    <i class="fa-regular fa-heart like-icon porfrosh-icon"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="img/pishnahadi-5.jpg" alt="Dior Homme" class="mx-auto">
+                        <div class="card-body ">
+                            <p class="text-primary fw-bold mb-0 porfrosh-toman mb-2 d-flex justify-content-start">۲۵,۰۰۰
+                                <span class="h6-size mx-1">
+                                    تومان</span>
+                            </p>
+                            <h6 class="fw-bold h6-size h6-size-2 line-height-normal"> عطر اورتو پاریسی مگاماره ORTO
+                                PARISI Megamare</h6>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <div>
+                                    <i class="fa-solid fa-cart-shopping porfrosh-icon "></i>
+                                    <i class="fa-regular fa-heart like-icon porfrosh-icon"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- end mahsole pishnahadi -->
+    <!-- resane -->
+    <section class="social-section py-5 resane-bg">
+        <div class="container">
+
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="support_info el_font el_s1"><a href="" title=""><i class=""></i><span></span></a></div>
+                </div>
+            </div>
+            <div class="mweb-swiper-pagination"></div>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-6">
+                    <div class="card text-white bg-telegram p-4 rounded-4 position-relative before">
+                        <div>
+                            <div class="d-flex justify-content-end mb-3 title-resane-tel">
+                                <span class="fw-bold mx-2">کانال تلگرام</span>
+                                <i class="fa-brands fa-telegram icon-resane"></i>
+                            </div>
+                            <div class="card-box-resane ">
+                                <p class="mb-1">صفحه رسمی تلگرام</p>
+                                <p class="mb-0 p-resane">@siinamirzaee
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card text-white bg-instagram p-4 rounded-4 position-relative">
+                        <div>
+                            <div div class="d-flex justify-content-end mb-3 title-resane">
+                                <span class="fw-bold mx-2">صفحه اینستاگرام</span>
+                                <i class="fa-brands fa-instagram  icon-resane"></i>
+                            </div>
+                            <div class="card-box-resane">
+                                <p class="mb-1">صفحه رسمی اینستاگرام</p>
+                                <p class="mb-0 p-resane-2">@_.sinanirzae
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- aks -->
+            <div class="row justify-content-center mt-3">
+                <div class="col-auto">
+                    <img src="img/igap" alt="Logo 3" class="icon-img img-resane">
+
+                </div>
+                <div class="col-auto">
+                    <img src="img/gap" alt="Logo 3" class="icon-img img-resane">
+                </div>
+                <div class="col-auto phone-m">
+                    <img src="img/sorosh" alt="Logo 2" class="icon-img img-resane">
+                </div>
+                <div class="col-auto phone-m">
+                    <img src="img/eitta" alt="Logo 1" class="icon-img img-resane">
+                </div>
+            </div>
+            <!-- end aks -->
+        </div>
+    </section>
+    <!-- end resane -->
+    <!-- footer -->
+    <section class="bg-css-footer text-white pt-5 position-relative">
+        <div class="container">
+            <div class="row text-center text-md-start">
+                <div class="col-12 col-md-3 mb-4">
+                    <div class="contact-box h-100 position-relative pe-md-4 text-end">
+                        <h5 class="fw-bold mb-3">ارتباط با ما</h5>
+                        <p class="mb-2">https://github.com/sinamirzaee12 <i class="fa-brands fa-github mx-2"></i></p>
+                        <p class="mb-2">09918529223 <i class="fa-solid fa-phone mx-2"></i></p>
+                        <p class="mb-4">exsinaw8484@gmail.com <i class="fa-solid fa-envelope mx-2"></i></p>
+
+                        <div class="vertical-line"></div>
+                        <div class="shop-icon-3">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-3 mb-4 text-end">
+                    <h5 class="fw-bold mb-3 title-footer">
+                        نماد اعتماد الکترونیکی <span class="text-primary">●</span>
+                    </h5>
+                    <img src="img/namad.png" alt="نماد اعتماد" class="img-footer-size">
+                </div>
+                <div class="col-12 col-md-3 mb-4 text-end font-card-cox ">
+                    <h5 class="fw-bold mb-4 title-footer">راهنمای خرید <span class="text-primary">●</span></h5>
+                    <ul class="list-unstyled">
+                        <li class="mt-3"><a href="#" class="text-white text-decoration-none css-li-footer">نحوه و زمان
+                                ارسال</a></li>
+                        <li class="mt-3"><a href="#" class="text-white text-decoration-none css-li-footer ">نحوه ثبت
+                                سفارش</a></li>
+                        <li class="mt-3"><a href="#" class="text-white text-decoration-none css-li-footer">قوانین و
+                                مقررات</a></li>
+                        <li class="mt-3"><a href="#" class="text-white text-decoration-none css-li-footer">سوالات
+                                متداول</a></li>
+                        <li class="mt-3"><a href="#" class="text-white text-decoration-none css-li-footer">تضمین اصالت
+                                کالا</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-3 mb-4 text-end font-card-cox">
+                    <h5 class="fw-bold mb-3 title-footer">دسترسی سریع <span class="text-primary">●</span></h5>
+                    <ul class="list-unstyled">
+                        <li class="mt-3"><a href="#" class="text-white text-decoration-none css-li-footer">وبلاگ</a>
+                        </li>
+                        <li class="mt-3"><a href="#" class="text-white text-decoration-none css-li-footer">برند ها</a>
+                        </li>
+                        <li class="mt-3"><a href="#" class="text-white text-decoration-none css-li-footer">پیگیری
+                                سفارش</a></li>
+                        <li class="mt-3"><a href="#" class="text-white text-decoration-none css-li-footer">تماس با
+                                ما</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 position-relative">
+                    <div class="border-footer-center"></div>
+                    <div class="border-footer-down d-flex justify-content-end">
+                        <div class="goto-top d-flex justify-content-center align-items-center">
+                            <i class="fa-solid fa-caret-up icon-hover-3"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="buton-footer"></div>
+    </section>
+
+    <!-- end footer -->
+</body>
+<script src="js/jquery-3.7.1.min.js"></script>
+<script src="icon/fontawesome-free-6.5.1-web/js/all.min.js"></script>
+<script src="icon/fontawesome-free-6.5.1-web/js/all.min.js"></script>
+<script src="OwlCarousel/js/owl.carousel.min.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/sina.js" defer></script>
+
+</html>

@@ -1,0 +1,461 @@
+/* header */
+@media (max-width: 767.98px) {
+  .logo-box {
+    display: none !important;
+  }
+
+  .header-menu {
+    display: none !important;
+  }
+
+  .container,
+  .row {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .col-12,
+  .col-md-5 {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .search-box {
+    width: 100% !important;
+  }
+
+  .search-box input {
+    width: 100% !important;
+    box-sizing: border-box;
+    margin-top: 15px;
+  }
+
+  .mobile-menu {
+    display: none;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    padding: 10px 0;
+  }
+
+  .mobile-menu a {
+    padding: 8px 20px;
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    border-bottom: 1px solid #eee;
+  }
+
+  .mobile-menu a:last-child {
+    border-bottom: none;
+  }
+
+  .mobile-menu.show {
+    display: flex !important;
+  }
+
+  .icon-circle {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+  }
+
+  .sidebar-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+    z-index: 9990;
+    display: none;
+  }
+
+  .sidebar-overlay.show {
+    display: block;
+  }
+
+  .sidebar.show {
+    left: 0;
+  }
+
+  .sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+
+  .sidebar-links a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 0;
+    border-bottom: 1px solid #555;
+    font-size: 15px;
+  }
+
+  .sidebar-links a:hover {
+    background-color: #444;
+  }
+
+  .phone-non {
+    display: none !important;
+  }
+
+  #userIcon {
+    display: none !important;
+  }
+}
+
+@media (min-width: 992px) {
+  .header-menu {
+    position: relative;
+    transition: all 0.3s ease-in-out;
+    z-index: 999;
+  }
+
+  .header-menu.sticky {
+    position: fixed;
+    top: 0;
+    left: -90px;
+    border-radius: 0px;
+    width: 100%;
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+
+.header-menu.sticky .menu-links {
+    display: flex !important;
+    justify-content: center !important;
+    gap: 8px; 
+    flex-wrap: nowrap;
+    width: 100%;
+  }
+
+  .header-menu.sticky .menu-links a {
+    padding: 5px 10px;
+    text-align: center;
+    white-space: nowrap;
+    color: #333;
+    text-decoration: none;
+    border-radius: 4px;
+    display: inline-block;
+    transition: background-color 0.2s;
+  }
+
+  .header-menu.sticky .menu-links a:hover {
+    background-color: #eee;
+  }
+
+}
+
+
+/* end header */
+/* slider */
+
+@media (max-width: 767.98px) {
+  .slider-caption {
+    transform: scale(0.8);
+    transform-origin: top right;
+    width: 50% !important;
+    max-width: 100% !important;
+    margin-top: 4px;
+  }
+
+  .carousel-inner {
+    height: auto !important;
+  }
+
+  .slider-caption .baner-btn {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  .slider-caption .baner-btn2 {
+    font-size: 3px !important;
+    padding: 5px 14px !important;
+    margin-top: -2px !important;
+
+  }
+
+  .line {
+    white-space: normal !important;
+    font-size: 5px;
+    margin-bottom: 0px;
+    margin-right: 34px;
+  }
+}
+
+/* end slider */
+/* por frosh tarin ha */
+@media (max-width: 767.98px) {
+  .h6-size {
+    font-size: 6px;
+  }
+
+  .porfrosh-icon {
+    font-size: 11px;
+  }
+
+  .porfrosh-toman {
+    font-size: 8px;
+  }
+
+  .owl-nav {
+    display: none !important;
+  }
+
+  .owl-dots {
+    display: none !important;
+  }
+
+  .phone-css-m {
+    margin-right: 0px;
+  }
+
+  .phone-css-s {
+    font-size: x-small;
+  }
+
+  .bg-image::after {
+
+    top: 311px;
+    height: 10%;
+  }
+}
+
+/* end por frosh tarin ha */
+/* esans mardane */
+@media (min-width: 768px) {
+  .size-box {
+    flex: 0 0 auto;
+    width: 24% !important;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .mardane-bg {
+    margin-top: 0px !important;
+  }
+
+}
+
+
+@media (max-width: 767.98px) {
+  .row-esans {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between !important;
+    align-items: center !important;
+  }
+
+  .row-esans>.col-auto {
+    flex: 0 0 auto;
+  }
+
+  .btn-view-all {
+    font-size: 12px;
+    padding: 6px 10px;
+    height: 11px;
+  }
+
+  .txt-view-all {
+    font-size: 5px;
+    margin: 3px !important;
+  }
+
+  .line-blue {
+
+    margin-right: 24px;
+    margin-left: 15px;
+    top: 8px;
+  }
+
+  .icon-view-all {
+    padding: 0px 0px !important;
+    font-size: 7px;
+    height: 10px;
+    width: 10px;
+  }
+
+  /* متن اسانس مردانه و تخفیف */
+  .row-esans .text-end {
+    text-align: right;
+  }
+
+  .row-esans .text-end .fw-bold {
+    font-size: 9px;
+    margin-bottom: 10px !important;
+    margin-top: -7px;
+  }
+
+  .row-esans .text-end small {
+    font-size: 7px;
+  }
+
+  /* آیکون وسط */
+  .icon-box {
+    width: 30px;
+    height: 30px;
+    font-size: 14px;
+    margin-right: 0px;
+    margin-top: -11px;
+  }
+
+  .triangle-box {
+    width: 0;
+    height: 0;
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 6px solid #17a2b8;
+    margin: 0 auto;
+    margin-top: 1px;
+  }
+
+  .gimat-box {
+    font-size: 10px;
+  }
+
+  .h6-size-1 {
+    font-size: 7px;
+  }
+
+  .h6-size-1-1 {
+    font-size: 7px;
+  }
+}
+
+/* end esans mardane */
+/* esans zanane */
+
+@media (max-width: 767.98px) {
+  .line-purple {
+    top: 8px;
+  }
+
+  .triangle-box-1 {
+    border-top: 6px solid rgb(213, 154, 252);
+    margin-top: 0px !important;
+  }
+}
+
+/* end esans zanane */
+/* mahsole pishnahadi */
+
+/* end mahsole pishnahadi */
+
+/* resane */
+@media (max-width: 767.98px) {
+  .swiper-wrapper {
+    width: 79%;
+    height: 95px;
+  }
+
+  .h6-size-2 {
+    font-size: 6px !important;
+  }
+
+  .phone-m {
+    margin-top: 30px;
+  }
+}
+
+/* end resane */
+/* footer */
+@media (max-width: 768px) {
+
+  .vertical-line,
+  .shop-icon-3 {
+    display: none !important;
+  }
+
+  .font-card-cox {
+    width: 50%;
+    display: inline-block;
+    text-align: center !important;
+    vertical-align: top;
+    margin-bottom: 45px;
+  }
+
+  .footer-namad,
+  .footer-contact {
+    width: 100% !important;
+    display: block;
+    text-align: center !important;
+    margin-top: 20px;
+  }
+
+  .footer-contact {
+    order: 4;
+  }
+
+  .row.text-center>div:nth-child(1) {
+    order: 4;
+  }
+
+  .row.text-center>div:nth-child(2) {
+    order: 3;
+  }
+
+  .row.text-center>div:nth-child(3) {
+    order: 1;
+  }
+
+  .row.text-center>div:nth-child(4) {
+    order: 2;
+  }
+
+  .row.text-center>div:nth-child(5) {
+    order: 5;
+  }
+
+  .border-footer-down {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 20px 0;
+    margin-top: 20px;
+  }
+
+  .goto-top {
+    margin: 0 auto;
+  }
+
+  .contact-box {
+    padding: 0 !important;
+  }
+
+  .row.text-center>div:nth-child(2),
+  .row.text-center>div:nth-child(1) {
+    text-align: center !important;
+  }
+
+  .row.text-center>div:nth-child(2) {
+    margin-bottom: 60px !important;
+  }
+
+  .row.text-center>div:nth-child(2) img {
+    display: block;
+    margin: 0 auto;
+  }
+
+  .contact-box {
+    text-align: center !important;
+    padding: 0 !important;
+  }
+
+  .contact-box p {
+    text-align: center !important;
+  }
+}
+
+/* end footer */
